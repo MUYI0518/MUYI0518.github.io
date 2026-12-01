@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>Beyond the frame · Cozyslip motion samples</title>
+  <link rel="preload" href="assets/noto-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer fetchpriority="low" src="vendor/gsap.min.js"></script>
+  <script defer fetchpriority="low" src="vendor/ScrollTrigger.min.js"></script>
+  <script defer fetchpriority="low" src="vendor/CustomEase.min.js"></script>
+  <script defer src="motion.js"></script>
+</head>
+<body id="top">
+  <header class="site-header shell">
+    <a class="brand" href="#top"><img src="assets/wordmark.webp" width="280" height="81" alt="Cozyslip"></a>
+    <nav aria-label="Samples">
+      <a href="#posters">Posters A/B</a>
+      <a href="#essentials">Basic effects</a>
+    </nav>
+    <button class="motion-control" type="button" data-motion-toggle hidden>Pause motion</button>
+  </header>
+
+  <main>
+    <section class="opening shell" id="posters" aria-labelledby="opening-title">
+      <div class="opening-heading">
+        <h1 id="opening-title">Beyond the frame</h1>
+        <p>Two poster studies for Strawberry Pineapple Coconut Breeze.</p>
+      </div>
+
+      <div class="poster-pair">
+        <figure class="poster poster-a">
+          <figcaption class="poster-label">
+            <h2>A <span>Living poster</span></h2>
+            <span class="poster-state">Loop</span>
+          </figcaption>
+          <div class="poster-stage">
+            <div class="poster-paper"></div>
+            <div class="poster-window">
+              <img class="portrait portrait-out portrait-loop" src="assets/poster-out-1280.webp"
+                srcset="assets/poster-out-720.webp 720w, assets/poster-out-1280.webp 1280w"
+                sizes="(max-width: 659px) calc(100vw - 36px), (max-width: 1359px) 45vw, 620px"
+                width="1280" height="853" fetchpriority="high"
+                alt="A woman extends her arm through the edge of a poster, holding a glass of golden fruit tea completely outside it.">
+            </div>
+          </div>
+        </figure>
+
+        <figure class="poster poster-b">
+          <figcaption class="poster-label">
+            <h2>B <span>Hover swap</span></h2>
+            <span class="poster-state" data-poster-state>In frame</span>
+          </figcaption>
+          <div class="poster-stage" data-poster-swap>
+            <div class="poster-paper"></div>
+            <div class="poster-window">
+              <img class="portrait portrait-in" src="assets/poster-in-1280.webp"
+                srcset="assets/poster-in-720.webp 720w, assets/poster-in-1280.webp 1280w"
+                sizes="(max-width: 659px) calc(100vw - 36px), (max-width: 1359px) 45vw, 620px"
+                width="1280" height="853"
+                alt="The same woman holds her cup close, inside the poster.">
+              <img class="portrait portrait-out" src="assets/poster-out-1280.webp"
+                srcset="assets/poster-out-720.webp 720w, assets/poster-out-1280.webp 1280w"
+                sizes="(max-width: 659px) calc(100vw - 36px), (max-width: 1359px) 45vw, 620px"
+                width="1280" height="853"
+                alt="The same woman reaches out of the poster with the glass fully outside it." hidden>
+            </div>
+            <button class="swap-target" type="button" aria-label="Keep the out-of-frame pose visible" aria-pressed="false" hidden></button>
+          </div>
+          <p class="poster-hint" data-swap-hint hidden>Hover the poster, or tap to switch.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section class="essentials" id="essentials" aria-labelledby="essentials-title">
+      <div class="section-intro shell">
+        <h2 id="essentials-title">Four basic effects</h2>
+        <span class="section-note">Marquee</span>
+      </div>
+
+      <div class="marquee">
+        <p class="sr-only">Pineapple, lemon, coconut, freeze-dried strawberry</p>
+        <div class="marquee-track" aria-hidden="true">
+          <div class="marquee-set"><span>Pineapple</span><span>Lemon</span><span>Coconut</span><span>Freeze-dried strawberry</span></div>
+          <div class="marquee-set"><span>Pineapple</span><span>Lemon</span><span>Coconut</span><span>Freeze-dried strawberry</span></div>
+          <div class="marquee-set"><span>Pineapple</span><span>Lemon</span><span>Coconut</span><span>Freeze-dried strawberry</span></div>
+          <div class="marquee-set"><span>Pineapple</span><span>Lemon</span><span>Coconut</span><span>Freeze-dried strawberry</span></div>
+        </div>
+      </div>
+
+      <section class="reveal shell" id="reveal" aria-labelledby="reveal-title">
+        <img class="reveal-photo" data-reveal src="assets/desk-pause.webp" width="1120" height="747"
+          loading="lazy" decoding="async" alt="A glass of pineapple and strawberry fruit tea on a sunlit desk.">
+        <div class="reveal-copy">
+          <h3 id="reveal-title" data-reveal>A minute away<br> from the desk.</h3>
+          <p data-reveal>A glass of pale-gold fruit tea, with pineapple, lemon, coconut and strawberry you can see.</p>
+          <span class="section-note" data-reveal>Fade in / out</span>
+        </div>
+      </section>
+
+      <section class="gallery-band" aria-labelledby="gallery-title">
+        <div class="gallery shell" data-gallery>
+          <div class="gallery-images" aria-label="Fruit tea image rotation">
+            <img class="gallery-image is-current gallery-serving" src="assets/serving.webp" width="920" height="920" loading="lazy"
+              alt="A clear serving pouch beside the brewed fruit tea.">
+            <img class="gallery-image" src="assets/scene.webp" width="1050" height="583" loading="lazy"
+              alt="Sunlit desk with a glass of golden fruit tea and a closed notebook." aria-hidden="true">
+            <img class="gallery-image" src="assets/cup-detail.webp" width="378" height="500" loading="lazy"
+              alt="A close-up of a pineapple ring, strawberry, lemon wheel and coconut in pale-gold tea." aria-hidden="true">
+          </div>
+          <div class="gallery-copy">
+            <h3 id="gallery-title">Image crossfade</h3>
+            <p class="gallery-caption" data-gallery-caption>The serving pouch and cup</p>
+            <div class="controls gallery-controls" data-gallery-controls hidden>
+              <button class="arrow-button" type="button" data-gallery-step="-1" aria-label="Previous image"><span class="arrow arrow-left" aria-hidden="true"></span></button>
+              <span class="position" data-gallery-count>1 / 3</span>
+              <button class="arrow-button" type="button" data-gallery-step="1" aria-label="Next image"><span class="arrow" aria-hidden="true"></span></button>
+              <span class="sr-only" data-gallery-announcement aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ingredients shell" aria-labelledby="ingredients-title">
+        <div class="ingredients-heading">
+          <div>
+            <h3 id="ingredients-title">Swipeable cards</h3>
+            <p>Four fruits in the blend.</p>
+          </div>
+          <div class="controls" data-card-controls hidden>
+            <button class="arrow-button" type="button" data-cards-step="-1" aria-label="Scroll ingredients left"><span class="arrow arrow-left" aria-hidden="true"></span></button>
+            <button class="arrow-button" type="button" data-cards-step="1" aria-label="Scroll ingredients right"><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <ul class="card-track" aria-label="Fruit ingredients" tabindex="0" data-card-track>
+          <li class="ingredient-card"><img src="assets/pineapple.webp" width="322" height="292" loading="lazy" alt=""><h4>Dried pineapple</h4></li>
+          <li class="ingredient-card"><img src="assets/lemon.webp" width="283" height="257" loading="lazy" alt=""><h4>Dried lemon</h4></li>
+          <li class="ingredient-card"><img src="assets/coconut.webp" width="303" height="230" loading="lazy" alt=""><h4>Dried coconut</h4></li>
+          <li class="ingredient-card"><img src="assets/strawberry.webp" width="325" height="291" loading="lazy" alt=""><h4>Freeze-dried strawberry</h4></li>
+        </ul>
+      </section>
+    </section>
+    <section class="reviews shell" id="reviews" aria-labelledby="reviews-title" data-reviews>
+      <div class="reviews-heading">
+        <div>
+          <h2 id="reviews-title">Creator reviews</h2>
+          <p id="reviews-note">Sample content — placeholders, to be replaced with real reviews before launch.</p>
+        </div>
+        <button class="reviews-toggle" type="button" aria-label="Pause review marquee"
+          aria-controls="reviews-track" aria-pressed="false" data-reviews-toggle hidden>
+          <svg class="reviews-pause-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <path d="M6 4v10m6-10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="reviews-play-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <path d="m6 3.5 8 5.5-8 5.5z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+
+      <svg width="0" height="0" class="reviews-symbols" aria-hidden="true">
+        <symbol id="reviews-star" viewBox="0 0 16 16">
+          <path d="m8 0 2.1 5.4L16 6l-4.5 3.8 1.4 5.7L8 12.4l-4.9 3.1 1.4-5.7L0 6l5.9-.6z" fill="currentColor"/>
+        </symbol>
+        <symbol id="reviews-rating" viewBox="0 0 100 16">
+          <use href="#reviews-star" width="16" height="16"/><use href="#reviews-star" x="21" width="16" height="16"/>
+          <use href="#reviews-star" x="42" width="16" height="16"/><use href="#reviews-star" x="63" width="16" height="16"/>
+          <use href="#reviews-star" x="84" width="16" height="16"/>
+        </symbol>
+        <symbol id="reviews-play" viewBox="0 0 20 20">
+          <path d="m7 4 9 6-9 6z" fill="currentColor"/>
+        </symbol>
+      </svg>
+
+      <div class="reviews-window" role="group" aria-label="Creator review cards" aria-describedby="reviews-note" tabindex="0">
+        <div class="rev-marquee-track" id="reviews-track">
+          <ul class="reviews-set" role="list">
+            <li class="review-card review-video review-scene">
+              <figure>
+                <img src="assets/scene.webp" width="1050" height="583" loading="lazy" decoding="async"
+                  alt="A glass of tea beside a notebook in afternoon light.">
+                <span class="review-video-mark" aria-hidden="true"><svg width="20" height="20"><use href="#reviews-play"/></svg></span>
+                <figcaption>Creator A · Video placeholder</figcaption>
+              </figure>
+            </li>
+            <li class="review-card review-text">
+              <svg class="review-stars" width="100" height="16" role="img" aria-label="Five-star placeholder rating"><use href="#reviews-rating"/></svg>
+              <p>“I’d film this by the window on an afternoon break.”</p>
+              <span>Creator B · Review placeholder</span>
+            </li>
+            <li class="review-card review-video review-serving">
+              <figure>
+                <img src="assets/serving.webp" width="920" height="920" loading="lazy" decoding="async"
+                  alt="A clear serving pouch beside a glass of fruit tea.">
+                <span class="review-video-mark" aria-hidden="true"><svg width="20" height="20"><use href="#reviews-play"/></svg></span>
+                <figcaption>Creator C · Video placeholder</figcaption>
+              </figure>
+            </li>
+            <li class="review-card review-text">
+              <svg class="review-stars" width="100" height="16" role="img" aria-label="Five-star placeholder rating"><use href="#reviews-rating"/></svg>
+              <p>“My opening shot would be the pouch beside the glass.”</p>
+              <span>Creator D · Review placeholder</span>
+            </li>
+            <li class="review-card review-video review-desk">
+              <figure>
+                <img src="assets/desk-pause.webp" width="1120" height="747" loading="lazy" decoding="async"
+                  alt="Sunlight falls across a glass of tea on a desk.">
+                <span class="review-video-mark" aria-hidden="true"><svg width="20" height="20"><use href="#reviews-play"/></svg></span>
+                <figcaption>Creator E · Video placeholder</figcaption>
+              </figure>
+            </li>
+            <li class="review-card review-text">
+              <svg class="review-stars" width="100" height="16" role="img" aria-label="Five-star placeholder rating"><use href="#reviews-rating"/></svg>
+              <p>“I’d set the glass down next to my notebook for the last shot.”</p>
+              <span>Creator F · Review placeholder</span>
+            </li>
+            <li class="review-card review-video">
+              <figure>
+                <img src="assets/cup-detail.webp" width="378" height="500" loading="lazy" decoding="async"
+                  alt="A close-up of fruit in a glass of tea.">
+                <span class="review-video-mark" aria-hidden="true"><svg width="20" height="20"><use href="#reviews-play"/></svg></span>
+                <figcaption>Creator G · Video placeholder</figcaption>
+              </figure>
+            </li>
+            <li class="review-card review-text">
+              <svg class="review-stars" width="100" height="16" role="img" aria-label="Five-star placeholder rating"><use href="#reviews-rating"/></svg>
+              <p>“I’d hold on the fruit in the glass for a beat.”</p>
+              <span>Creator H · Review placeholder</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <span>Cozyslip motion studies</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
