@@ -25,7 +25,7 @@
 | --- | --- | --- | --- |
 | Morning Reset | A first sip at the kitchen table. | 晨光刚落到餐桌，奶油纸 `#F7F2E8` | Grapefruit Mint Lift |
 | Desk Pause | A cold sip between tabs. | 在工位切换任务时留一点空档。`#D5D9D0` 由 `#F7F6EF` 85% ＋ `#163322` 15% 调成 | Strawberry Pineapple Coconut Breeze |
-| After Hours | Keys down, kettle on. | 回家放下钥匙。`#465B4A` 由 `#163322` 77% ＋ `#E7E0D0` 23% 调成 | Apple Orange Ember（占位） |
+| After Hours | Keys down, kettle on. | 回家放下钥匙。`#465B4A` 由 `#163322` 77% ＋ `#E7E0D0` 23% 调成 | Apple Orange Ember |
 | Lights Down | One last sip by lamplight. | 台灯下的一口收尾，深绿 `#163322` | Rose Citrus Bloom |
 
 ### After Hours 单列呈审
