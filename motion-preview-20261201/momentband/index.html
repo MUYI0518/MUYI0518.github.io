@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F6EF">
+  <title>Find your moment | Cozyslip</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="moments.js"></script>
+</head>
+<body>
+  <main class="page">
+    <section class="moments" aria-labelledby="moments-title">
+      <header class="masthead">
+        <img class="wordmark" src="assets/wordmark.webp" alt="Cozyslip" width="512" height="200">
+        <h1 id="moments-title">Find your moment.</h1>
+        <div class="controls">
+          <button class="rotation" type="button" role="switch" aria-checked="true" disabled>
+            <span>Auto-rotate</span>
+            <span class="rotation-track" aria-hidden="true"></span>
+          </button>
+          <span class="motion-preference" id="motion-preference" hidden>Reduced motion</span>
+        </div>
+      </header>
+
+      <div class="bands">
+        <article class="band morning is-open">
+          <h2 class="band-heading">
+            <button class="band-trigger" id="morning-trigger" type="button"
+                    aria-expanded="true" aria-controls="morning-product"
+                    aria-describedby="morning-line">
+              Morning Reset
+              <span class="band-mark" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <p class="moment-line" id="morning-line">A first sip at the kitchen table.</p>
+          <div class="product" id="morning-product" aria-labelledby="morning-trigger" role="region">
+            <p class="product-name">Grapefruit Mint Lift</p>
+            <img src="assets/grapefruit-main.webp" width="640" height="640" alt="Grapefruit and mint fruit tea beside its clear serving pouch">
+          </div>
+        </article>
+
+        <article class="band desk">
+          <h2 class="band-heading">
+            <button class="band-trigger" id="desk-trigger" type="button"
+                    aria-expanded="false" aria-controls="desk-product"
+                    aria-describedby="desk-line">
+              Desk Pause
+              <span class="band-mark" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <p class="moment-line" id="desk-line">A cold sip between tabs.</p>
+          <div class="product" id="desk-product" aria-labelledby="desk-trigger" role="region" inert>
+            <p class="product-name">Strawberry Pineapple Coconut Breeze</p>
+            <img src="assets/strawberry-main.webp" width="640" height="640" alt="Strawberry, pineapple and coconut fruit tea beside its clear serving pouch">
+          </div>
+        </article>
+
+        <article class="band after-hours">
+          <h2 class="band-heading">
+            <button class="band-trigger" id="evening-trigger" type="button"
+                    aria-expanded="false" aria-controls="evening-product"
+                    aria-describedby="evening-line pairing-note">
+              After Hours
+              <span class="band-mark" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <p class="moment-line" id="evening-line">Keys down, kettle on.</p>
+          <p class="pairing-note" id="pairing-note" lang="zh-CN">配对待主聊天定</p>
+          <div class="product" id="evening-product" aria-labelledby="evening-trigger" role="region" inert>
+            <p class="product-name">Apple Orange Ember</p>
+            <img src="assets/ember-main.webp" width="640" height="640" alt="Apple and orange tea beside its clear serving pouch">
+          </div>
+        </article>
+
+        <article class="band lights-down">
+          <h2 class="band-heading">
+            <button class="band-trigger" id="night-trigger" type="button"
+                    aria-expanded="false" aria-controls="night-product"
+                    aria-describedby="night-line">
+              Lights Down
+              <span class="band-mark" aria-hidden="true"></span>
+            </button>
+          </h2>
+          <p class="moment-line" id="night-line">One last sip by lamplight.</p>
+          <div class="product" id="night-product" aria-labelledby="night-trigger" role="region" inert>
+            <p class="product-name">Rose Citrus Bloom</p>
+            <img src="assets/rose-main.webp" width="640" height="640" alt="Golden rose and citrus fruit tea beside its clear serving pouch">
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
