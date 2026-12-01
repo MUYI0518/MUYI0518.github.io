@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Cozyslip · CTA button study</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="press.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <img src="assets/wordmark.webp" alt="Cozyslip" width="280" height="81">
+    <p>CTA motion study</p>
+  </header>
+  <main>
+    <section class="product" aria-labelledby="product-title">
+      <img class="product-photo" src="assets/papaya-main.jpg" width="1024" height="1024"
+        alt="A glass of Papaya Dragonfruit Glow beside a clear fruit-tea pouch, dried fruit and lemon">
+      <div class="buybox">
+        <h1 id="product-title">Papaya Dragonfruit<br> Glow Fruit Tea</h1>
+        <p class="moment"><strong>Desk Pause</strong><span aria-hidden="true"> · </span>Pour a glass between tasks.</p>
+        <p class="price">$29.99</p>
+        <button class="press-button" type="button" id="buy">
+          <span class="button-face">Add to cart</span>
+        </button>
+        <p class="cart-status" id="cart-status" role="status">Demo cart · 0 items</p>
+      </div>
+    </section>
+    <section class="states" aria-labelledby="states-title">
+      <h2 id="states-title">Static button states</h2>
+      <ul class="state-grid" role="list">
+        <li><span>Rest</span><div class="button-face" aria-hidden="true">Add to cart</div></li>
+        <li><span>Hover</span><div class="button-face" data-state="hover" aria-hidden="true">Add to cart</div></li>
+        <li><span>Active</span><div class="button-face" data-state="active" aria-hidden="true">Add to cart</div></li>
+        <li><span>Focus</span><div class="button-face" data-state="focus" aria-hidden="true">Add to cart</div></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F6EF">
+  <title>Find your fruit tea | Cozyslip</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <img class="wordmark" src="assets/wordmark.webp" alt="Cozyslip">
+      <p class="cart-counter" aria-hidden="true">Demo cart <span id="cart-count">0</span></p>
+      <p class="visually-hidden" id="cart-status" role="status">Demo cart is empty.</p>
+    </div>
+  </header>
+  <main class="shop">
+    <div class="shop-heading">
+      <h1>Find your fruit tea.</h1>
+      <p class="interaction-tip">
+        <span class="mouse-tip">Hover over a blend to reveal Add to Cart.</span>
+        <span class="touch-tip">Tap a blend to reveal Add to Cart.</span>
+      </p>
+    </div>
+
+    <div class="product-grid">
+      <article class="product-card" aria-labelledby="papaya-name">
+        <img class="product-image" src="assets/papaya-main.jpg" width="1024" height="1024"
+          alt="A clear serving pouch and a glass of papaya and dragon fruit tea">
+        <div class="card-caption">
+          <h2 id="papaya-name">Papaya Dragonfruit Glow</h2>
+          <p class="price">$29.99</p>
+        </div>
+        <button class="reveal" type="button" aria-expanded="false" aria-controls="papaya-offer"
+          aria-label="Purchase options for Papaya Dragonfruit Glow" hidden></button>
+        <div class="offer" id="papaya-offer" inert>
+          <div class="offer-content">
+            <p class="offer-name" aria-hidden="true">Papaya Dragonfruit Glow</p>
+            <p class="price" aria-hidden="true">$29.99</p>
+            <button class="add-button" type="button" aria-label="Add to Cart, Papaya Dragonfruit Glow">Add to Cart</button>
+            <p class="add-feedback" aria-hidden="true"></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" aria-labelledby="strawberry-name">
+        <img class="product-image" src="assets/strawberry-main.jpeg" width="1024" height="1024"
+          alt="A clear serving pouch and a glass of strawberry, pineapple and coconut tea">
+        <div class="card-caption">
+          <h2 id="strawberry-name">Strawberry Pineapple Coconut Breeze</h2>
+          <p class="price">$29.99</p>
+        </div>
+        <button class="reveal" type="button" aria-expanded="false" aria-controls="strawberry-offer"
+          aria-label="Purchase options for Strawberry Pineapple Coconut Breeze" hidden></button>
+        <div class="offer" id="strawberry-offer" inert>
+          <div class="offer-content">
+            <p class="offer-name" aria-hidden="true">Strawberry Pineapple Coconut Breeze</p>
+            <p class="price" aria-hidden="true">$29.99</p>
+            <button class="add-button" type="button" aria-label="Add to Cart, Strawberry Pineapple Coconut Breeze">Add to Cart</button>
+            <p class="add-feedback" aria-hidden="true"></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
